@@ -496,7 +496,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
   transition: background-color .2s ease;
 }
 .fig__zoom:hover .fig__badge { background: rgba(190, 159, 99, .95); color: #12202B; }
-.fig figcaption, .loc__map figcaption, .comm__fig figcaption, .cinfo__map figcaption {
+.fig figcaption, .loc__map figcaption, .comm__fig figcaption {
   font-size: 12.5px; color: var(--muted-2);
 }
 
@@ -717,7 +717,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
     linear-gradient(180deg, rgba(7, 24, 37, .04) 0%, rgba(7, 24, 37, 0) 30%),
     var(--bg-grey);
 }
-.contact { display: grid; grid-template-columns: 1.15fr .85fr; gap: 26px; align-items: start; }
+.contact { display: grid; grid-template-columns: 1.15fr .85fr; gap: 26px; align-items: stretch; }
 
 .cform {
   background: #fff; border: 1px solid var(--line); border-radius: 2px;
@@ -776,13 +776,15 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 .cform__hint a { color: var(--ink); font-weight: 600; border-bottom: 1px solid var(--line-2); }
 .cform.is-sending { opacity: .75; pointer-events: none; }
 
-.cinfo { display: flex; flex-direction: column; gap: 14px; }
+.cinfo { display: flex; flex-direction: column; }
 .cinfo__card {
   background: #fff; border: 1px solid var(--line); border-radius: 2px; padding: 24px 26px;
 }
 .cinfo__card--call {
   background: linear-gradient(150deg, #0A2130, #123B4A);
   border-color: transparent; color: #fff;
+  display: flex; flex-direction: column; justify-content: center;
+  flex: 1 1 auto; padding: 44px 34px;
 }
 .cinfo__kicker {
   font-size: 11px; letter-spacing: .18em; font-weight: 700; color: var(--gold);
@@ -796,19 +798,10 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 .cinfo__tel:hover { color: var(--gold-2); }
 .cinfo__desc { margin-top: 8px; font-size: 13px; color: rgba(255, 255, 255, .7); }
 .cinfo__state {
-  display: inline-flex; align-items: center; gap: 7px; margin-top: 14px;
+  display: inline-flex; align-self: flex-start; align-items: center; gap: 7px; margin-top: 14px;
   font-size: 12.5px; font-weight: 600; color: #fff;
   background: rgba(163, 22, 92, .9); padding: 5px 11px; border-radius: 2px;
 }
-.cinfo__addr { font-size: 16px; font-weight: 600; letter-spacing: -.02em; }
-.link-map {
-  display: inline-block; margin-top: 8px; font-size: 13px; color: var(--muted);
-  border-bottom: 1px solid var(--line-2); padding-bottom: 1px;
-}
-.link-map:hover { color: var(--ink); border-color: var(--gold); }
-.cinfo__map { border: 1px solid var(--line); background: #fff; padding: 10px; }
-.cinfo__map img { width: 100%; }
-.cinfo__map figcaption { margin-top: 8px; text-align: center; }
 
 /* ---------- Footer ---------- */
 .foot { background: #06131E; color: rgba(255, 255, 255, .62); padding: 54px 0 40px; }
@@ -950,7 +943,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
   .contact { grid-template-columns: 1fr; }
   .cinfo { flex-direction: row; flex-wrap: wrap; }
   .cinfo__card { flex: 1 1 240px; }
-  .cinfo__map { flex: 1 1 100%; max-width: 420px; }
+  .cinfo__card--call { justify-content: flex-start; }
 }
 
 @media (max-width: 960px) {
@@ -1060,6 +1053,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
   .cform { padding: 24px 18px 22px; }
   .cinfo__tel { font-size: 30px; }
   .cinfo__card { padding: 20px; }
+  .cinfo__card--call { padding: 28px 22px; }
 
   .modal { padding: 12px; }
   .modal__head { padding: 16px 18px; }
