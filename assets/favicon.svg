@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="중흥S-클래스 리버시티">
+  <rect width="64" height="64" rx="13" fill="#071825"/>
+  <path d="M12 45.5c6.4-5.4 12.8-5.4 19.2 0s12.8 5.4 19.2 0" fill="none" stroke="#BE9F63" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+  <path d="M12 52c6.4-4.6 12.8-4.6 19.2 0s12.8 4.6 19.2 0" fill="none" stroke="#BE9F63" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+  <text x="32" y="33" text-anchor="middle" font-family="'Pretendard','Segoe UI',Arial,sans-serif" font-size="26" font-weight="700" fill="#ffffff">S</text>
+</svg>
