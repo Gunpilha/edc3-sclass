@@ -784,12 +784,12 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
   background: linear-gradient(150deg, #0A2130, #123B4A);
   border-color: transparent; color: #fff;
   display: flex; align-items: center; justify-content: space-between;
-  flex-wrap: wrap; gap: 18px 32px;
-  padding: 30px 38px;
+  flex-wrap: wrap; gap: 16px 28px;
+  padding: 28px 38px;
 }
-.cinfo__call-main { display: flex; flex-direction: column; }
+.cinfo__call-main { display: flex; flex-direction: column; max-width: 620px; }
 .cinfo__call-main .cinfo__kicker { margin-bottom: 6px; }
-.cinfo__call-side { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; text-align: right; }
+.cinfo__call-main .cinfo__desc { margin-top: 8px; }
 .cinfo__kicker {
   font-size: 11px; letter-spacing: .18em; font-weight: 700; color: var(--gold);
   text-transform: uppercase; margin-bottom: 10px;
@@ -945,7 +945,6 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
   .comm { grid-template-columns: 1fr; gap: 30px; }
   .comm__fig { max-width: 520px; }
   .cinfo__card--call { flex-direction: column; align-items: flex-start; gap: 14px; }
-  .cinfo__call-side { align-items: flex-start; text-align: left; }
 }
 
 @media (max-width: 960px) {
