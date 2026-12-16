@@ -1,0 +1,208 @@
+/* ==========================================================================
+   에코델타시티 중흥S-클래스 리버시티 — 서브페이지 확장 스타일
+   styles.css 뒤에 로드합니다.
+   ========================================================================== */
+
+/* ---------- 서브페이지 히어로 ---------- */
+.phero {
+  position: relative;
+  padding: calc(var(--hdr-h) + 64px) 0 56px;
+  color: #fff;
+  background:
+    radial-gradient(120% 90% at 85% 0%, rgba(190, 159, 99, .16) 0%, rgba(190, 159, 99, 0) 55%),
+    radial-gradient(90% 80% at 0% 100%, rgba(18, 73, 90, .55) 0%, rgba(7, 24, 37, 0) 60%),
+    linear-gradient(160deg, #061723 0%, #0A2130 55%, #061723 100%);
+}
+.phero__title {
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 500;
+  line-height: 1.26;
+  letter-spacing: -.035em;
+  max-width: 900px;
+}
+.phero__title em { font-style: normal; color: var(--gold-2); }
+.phero__lead {
+  margin-top: 16px;
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, .8);
+  max-width: 820px;
+}
+.phero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+.phero__meta li {
+  padding: 11px 18px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 3px;
+  background: rgba(8, 24, 36, .38);
+  min-width: 118px;
+}
+.phero__meta b { display: block; font-size: 16px; font-weight: 700; color: #fff; letter-spacing: -.01em; }
+.phero__meta span { font-size: 12px; color: rgba(255, 255, 255, .65); }
+
+.crumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, .5);
+}
+.crumb a { color: rgba(255, 255, 255, .82); }
+.crumb a:hover { color: var(--gold-2); }
+.crumb span[aria-current="page"] { color: var(--gold-2); }
+
+/* ---------- 섹션 배경 보조 ---------- */
+.sec--white { background: #fff; }
+.sec--soft { background: var(--bg-soft); }
+
+/* ---------- 카드 그리드 ---------- */
+.subgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.subgrid--3 { grid-template-columns: repeat(3, 1fr); }
+.subcard {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 24px 24px 26px;
+}
+.subcard__kicker {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+.subcard h3 { font-size: 17px; font-weight: 700; letter-spacing: -.03em; margin-bottom: 8px; }
+.subcard p { font-size: 13.5px; color: var(--muted); line-height: 1.68; }
+.subcard p + p { margin-top: 8px; }
+
+/* ---------- 순서 안내 ---------- */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; counter-reset: step; }
+.steps li {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 24px 22px 26px;
+}
+.steps b {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+.steps h3 { font-size: 16.5px; font-weight: 700; letter-spacing: -.03em; margin-bottom: 7px; }
+.steps p { font-size: 13.5px; color: var(--muted); line-height: 1.66; }
+
+/* ---------- 강조 콜아웃 ---------- */
+.subcall {
+  margin-top: 30px;
+  padding: 26px 30px;
+  background: linear-gradient(150deg, #0A2130, #123B4A);
+  border-radius: 2px;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 28px;
+}
+.subcall__title { font-size: 19px; font-weight: 600; letter-spacing: -.03em; }
+.subcall__text { margin-top: 6px; font-size: 13px; color: rgba(255, 255, 255, .72); line-height: 1.65; }
+.subcall__btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.subcall__tel { font-size: 26px; font-weight: 700; color: var(--gold-2); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+
+/* ---------- FAQ ---------- */
+.faq { border-top: 2px solid var(--ink); background: #fff; }
+.faq__item { border-bottom: 1px solid var(--line); }
+.faq__item summary {
+  position: relative;
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 48px 20px 24px;
+  font-size: 16.5px;
+  font-weight: 600;
+  letter-spacing: -.02em;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after {
+  content: "+";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1;
+}
+.faq__item[open] summary::after { content: "−"; }
+.faq__item summary:hover { background: #FAFAF8; }
+.faq__q { color: var(--gold); font-weight: 700; margin-right: 8px; }
+.faq__a {
+  padding: 0 24px 22px 24px;
+  font-size: 14.5px;
+  line-height: 1.78;
+  color: var(--muted);
+}
+.faq__a p + p { margin-top: 8px; }
+.faq__a a { color: var(--ink); font-weight: 600; border-bottom: 1px solid var(--line-2); }
+
+/* ---------- 푸터 서브페이지 내비 ---------- */
+.footnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, .1);
+}
+.footnav a { font-size: 12.5px; color: rgba(255, 255, 255, .62); }
+.footnav a:hover, .footnav a[aria-current="page"] { color: var(--gold-2); }
+
+/* ---------- 메인 페이지: 상세 안내 카드 ---------- */
+.sec--guide { background: var(--bg-soft); }
+.guide { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.guide__card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 20px 22px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+}
+.guide__card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--gold); }
+.guide__no { font-size: 11px; font-weight: 700; letter-spacing: .18em; color: var(--gold); }
+.guide__title { font-size: 17px; font-weight: 700; letter-spacing: -.03em; }
+.guide__desc { font-size: 13px; line-height: 1.62; color: var(--muted); }
+.guide__go { margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 600; color: var(--ink); }
+.guide__go span { color: var(--gold); }
+
+/* ---------- 반응형 ---------- */
+@media (max-width: 1024px) {
+  .guide { grid-template-columns: repeat(3, 1fr); }
+  .subgrid--3 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 960px) {
+  .phero { padding: calc(var(--hdr-h) + 44px) 0 42px; }
+  .phero__lead { font-size: 14.5px; }
+  .subcall { padding: 22px 20px; }
+}
+
+@media (max-width: 640px) {
+  .subgrid, .subgrid--3, .steps, .guide { grid-template-columns: 1fr; }
+  .faq__item summary { padding: 17px 42px 17px 18px; font-size: 15px; }
+  .faq__a { padding: 0 18px 18px; font-size: 14px; }
+  .subcall__tel { font-size: 24px; }
+}
