@@ -18,6 +18,7 @@
   --gold: #BE9F63;
   --gold-2: #D8C39A;
   --gold-3: #F0E7D5;
+  --gold-hi: #F0D080;
   --magenta: #A3165C;
   --orange: #E07B24;
   --blue: #1F8FC4;
@@ -255,9 +256,34 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
   letter-spacing: -.035em;
   text-shadow: 0 2px 30px rgba(0, 0, 0, .35);
 }
-.hero__title span { display: block; }
-.hero__title em { font-style: normal; color: var(--gold-2); font-weight: 500; }
-.hero__line2 { font-weight: 600; }
+.hero__title span { display: block; white-space: nowrap; }
+/* 1) 입주시까지 — 기존 제목(68px 기준)의 절반 크기 도입 문구 */
+.hero__line1 {
+  font-size: .5em;
+  line-height: 1.25;
+  font-weight: 500;
+  color: rgba(255, 255, 255, .94);
+  letter-spacing: -.015em;
+  margin-bottom: .15em;
+}
+/* 2) 계약금 500만원 — 가장 크고 굵은 금색 강조 (주인공) */
+.hero__line2 {
+  font-size: 1.18em;
+  line-height: 1.02;
+  font-weight: 800;
+  color: var(--gold-hi);
+  letter-spacing: -.045em;
+  text-shadow: 0 4px 26px rgba(0, 0, 0, .5), 0 0 34px rgba(240, 208, 128, .34);
+}
+/* 3) 3억원대 아파트 — 계약금 바로 아래, 한 단계 작은 흰색 위계 */
+.hero__line3 {
+  font-size: .9em;
+  line-height: 1.12;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -.04em;
+  margin-top: .05em;
+}
 .hero__sub {
   margin-top: 20px; font-size: clamp(15px, 1.6vw, 19px); color: rgba(255, 255, 255, .9);
   font-weight: 400; letter-spacing: -.005em;
@@ -1062,7 +1088,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
   .modal__foot { padding: 14px 18px 18px; }
 }
 
-/* 히어로 첫 줄(입주시까지 계약금 500만원)이 좁은 휴대폰 폭에서 꺾이지 않도록 제목 크기를 폭에 맞춰 줄입니다 */
+/* 히어로 제목이 좁은 휴대폰 폭에서도 한 줄씩 유지되도록 기준 크기를 폭에 맞춰 줄입니다(세 줄 모두 em 비율로 함께 조정) */
 @media (max-width: 480px) {
   .hero__title { font-size: clamp(20px, 6.6vw, 34px); }
 }
