@@ -1064,7 +1064,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 
 /* 히어로 첫 줄(입주시까지 계약금 500만원)이 좁은 휴대폰 폭에서 꺾이지 않도록 제목 크기를 폭에 맞춰 줄입니다 */
 @media (max-width: 480px) {
-  .hero__title { font-size: clamp(21px, 7vw, 34px); }
+  .hero__title { font-size: clamp(20px, 6.6vw, 34px); }
 }
 
 @media (max-width: 400px) {
